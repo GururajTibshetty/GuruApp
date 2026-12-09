@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Outer golden metallic ring -->
+    <path
+        android:pathData="M54,22 A32,32 0 1,0 86,54 L86,50 L56,50 L56,58 L77,58 A24,24 0 1,1 71.5,37.5 L77.5,31.5 A32,32 0 0,0 54,22 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:endX="84"
+                android:endY="84"
+                android:startX="24"
+                android:startY="24"
+                android:type="linear">
+                <item android:color="#FFE082" android:offset="0.0" />
+                <item android:color="#F5B82E" android:offset="0.45" />
+                <item android:color="#C88A12" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Inner subtle gold accent ring -->
+    <path
+        android:pathData="M54,27.5 A26.5,26.5 0 1,0 79.5,60.5"
+        android:strokeWidth="1.5"
+        android:strokeColor="#FFF3C4"
+        android:fillColor="#00000000" />
+</vector>
